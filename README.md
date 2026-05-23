@@ -187,7 +187,7 @@ See [`ROADMAP.md`](./ROADMAP.md) for the v0.1 → v1.0 path (~2-3 months of week
 
 ## Migrating from frappe-gantt
 
-If you're using `frappe-gantt` in a construction PM product and need real scheduling-engine behaviour, this is built for you. v1.0 will include a direct migration guide. Bode CM (NZ residential construction-management SaaS) is the prototypical consumer.
+If you're using `frappe-gantt` in a construction PM product and need real scheduling-engine behaviour, this is built for you. v1.0 will include a direct migration guide. 
 
 ## License
 
@@ -201,6 +201,3 @@ Per ADR-004, the project is MIT through v1.0. A commercial tier (open-core, dual
 
 Rips Cassels ([DipSprayArc](https://github.com/DipSprayArc) on GitHub).
 
-## Relationship to Bode
-
-Personal IP — separate from Rips's work at Bode (NZ residential builder + construction-management SaaS). Bode may consume the component as a future replacement for `frappe-gantt` in its CM app, but that is an independent and downstream decision.
