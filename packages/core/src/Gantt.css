@@ -1,0 +1,62 @@
+/* Non-working day shading on the time scale.
+ * Applied to cells where the calendar has no working intervals for the
+ * given date (weekends + holiday exceptions). Construction PMs expect
+ * to see at a glance which days the crew is on site. */
+.construction-gantt-non-working {
+  background: rgba(241, 245, 249, 0.65);
+}
+
+/* Today-line marker. Red 2px vertical line; high-priority visual cue for
+ * what the date cursor is on. */
+.construction-gantt-marker-today {
+  background: #ef4444;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Generic milestone marker (council inspections, payment-claim dates,
+ * handover gates). Blue, less aggressive than today. */
+.construction-gantt-marker-milestone {
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+/* Phantom baseline-row styling. Each row gets `.bode-baseline-ghost`
+ * plus a `.bode-baseline-${N}` class identifying WHICH baseline.
+ * Consumers override colours by re-declaring `.bode-baseline-N` with
+ * higher specificity or `!important`. */
+.bode-baseline-ghost {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 60%;
+  margin-top: 15%;
+  padding: 0 8px;
+  border-radius: 3px;
+  font-size: 9px;
+  font-style: italic;
+  color: #ffffff;
+  opacity: 0.85;
+  white-space: nowrap;
+}
+
+/* Per-baseline palette. Picked for distinguishability + colourblind-
+ * friendly ordering: greys → cool blues → warm reds for higher indices.
+ * Consumers override by re-declaring with higher specificity or `!important`.
+ *
+ * Lighter backgrounds (amber, lime, cyan, teal, orange) override the default
+ * white text to slate `#0f172a` so the small italic label remains legible
+ * (WCAG AA 4.5:1 for small text). Darker backgrounds keep the ghost rule's
+ * white text. */
+.bode-baseline-0  { background: #6b7280; }  /* gray */
+.bode-baseline-1  { background: #3b82f6; }  /* blue */
+.bode-baseline-2  { background: #8b5cf6; }  /* violet */
+.bode-baseline-3  { background: #14b8a6; color: #0f172a; }  /* teal */
+.bode-baseline-4  { background: #f59e0b; color: #0f172a; }  /* amber */
+.bode-baseline-5  { background: #ec4899; }  /* pink */
+.bode-baseline-6  { background: #06b6d4; color: #0f172a; }  /* cyan */
+.bode-baseline-7  { background: #84cc16; color: #0f172a; }  /* lime */
+.bode-baseline-8  { background: #f97316; color: #0f172a; }  /* orange */
+.bode-baseline-9  { background: #a855f7; }  /* purple */
+.bode-baseline-10 { background: #dc2626; }  /* red */

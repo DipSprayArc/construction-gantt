@@ -1,0 +1,25 @@
+{
+  "name": "@construction-gantt/playground",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "construction-gantt": "workspace:*",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "storybook": "^10.4.0",
+    "@storybook/react-vite": "^10.4.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.2",
+    "typescript": "^5.9.2",
+    "vite": "^8.0.13"
+  }
+}
